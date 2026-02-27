@@ -1,0 +1,5 @@
+{
+  "name": "ReconcileAI - Bank Reconciliation",
+  "description": "A smart bank reconciliation tool that compares Bank CSVs with Book Ledger CSVs using date matching, amount balancing, and fuzzy text description matching.",
+  "requestFramePermissions": []
+}
